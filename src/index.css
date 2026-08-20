@@ -1,0 +1,11 @@
+@import "tailwindcss";
+body{
+  background-color: rgb(29, 27, 27);
+  color:white
+}
+
+
+a:active{
+  transform: scale(1.1);
+  transition: all linear 0.3s ease;
+}
